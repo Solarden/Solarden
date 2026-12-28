@@ -9,9 +9,9 @@ health data. Based in Poland (CET), working in English and Polish.
 
 **Worth a look**
 
-- [szawel.com](https://github.com/Solarden/szawel.com): a server-authoritative game as a backend
+- [solarden.dev](https://github.com/Solarden/solarden.dev): a server-authoritative game as a backend
   demo. Rules exist once, server-side; every command is signed and replay-protected; the console
-  reads as an audit trail. [Play it](https://www.szawel.com).
+  reads as an audit trail. [Play it](https://solarden.dev).
 - [target-analyzer](https://github.com/Solarden/target-analyzer): scoring photos of paper targets,
   with classic CV, a VLM and a custom YOLO compared side by side on identical data.
 - [expense-analyzer](https://github.com/Solarden/expense-analyzer): self-hosted expense analysis:
@@ -19,4 +19,4 @@ health data. Based in Poland (CET), working in English and Polish.
 - [esphome-cht8305-bitbang](https://github.com/Solarden/esphome-cht8305-bitbang): an ESPHome
   component from de-clouding Tuya BK7231N devices: vendor firmware out, authenticated local control in.
 
-[szawel.com](https://www.szawel.com) · [LinkedIn](https://www.linkedin.com/in/pawel-chraczynski/) · contact@szawel.com
+[solarden.dev](https://solarden.dev) · [LinkedIn](https://www.linkedin.com/in/pawel-chraczynski/) · contact@solarden.dev
